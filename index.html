@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Entre Páginas — Livraria &amp; Autoajuda Editorial</title>
+</head>
+<body>
+    <header class="topo">
+        <div class="topo-container">
+            <a href="#apresentacao" class="marca">Entre Páginas</a>
+
+            <!-- Controle do menu mobile em CSS puro -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-mobile" aria-label="Abrir ou fechar menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
+            <nav class="navegacao" aria-label="Navegação principal">
+                <ul>
+                    <li><a href="#apresentacao">Início</a></li>
+                    <li><a href="#catalogo">Catálogo</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Banner de Apresentação -->
+        <section id="apresentacao" class="hero-livraria">
+            <div class="hero-overlay">
+                <p class="selo-hero">Curadoria &amp; Edição Independente</p>
+                <h1>Entre Páginas</h1>
+                <p class="descricao-hero">
+                    Seleção editorial e minimalista de livros de autoajuda, escuta interior e
+                    cuidado emocional para acompanhar o seu ritmo.
+                </p>
+                <p class="info-local">
+                    CLS 308, Bloco B, Loja 14 — Asa Sul, Brasília — DF
+                </p>
+                <span class="badge-horario">Terça a Sábado, das 10h às 20h</span>
+            </div>
+        </section>
+
+        <!-- Catálogo Principal -->
+        <section id="catalogo" class="catalogo">
+            <div class="catalogo-container">
+                <h2>Conheça nosso catálogo</h2>
+
+                <!-- Categoria 1 -->
+                <h3 class="categoria-titulo">Autoconhecimento e Emoções</h3>
+                <div class="grade-livros">
+                    <article class="livro-card">
+                        <figure class="livro-imagem">
+                            <img src="img/talvez-sua-jornada.jpg" alt="Capa do livro Talvez sua jornada agora seja só sobre você">
+                        </figure>
+                        <div class="livro-conteudo">
+                            <h4>Talvez sua jornada agora seja só sobre você</h4>
+                            <p class="livro-detalhes">
+                                Edição em papel pólen, capa fosca texturizada, marcador de páginas em cartão kraft e reflexão inicial da curadoria.
+                            </p>
+                            <p class="livro-preco">R$ 54,00</p>
+                            <label class="btn-carrinho">
+                                <input type="checkbox" class="check-item" aria-label="Adicionar Talvez sua jornada agora seja só sobre você ao carrinho">
+                                <span>Adicionar ao carrinho</span>
+                            </label>
+                        </div>
+                    </article>
+
+                    <article class="livro-card">
+                        <figure class="livro-imagem">
+                            <img src="img/depressao-borboleta-azul.jpg" alt="Capa do livro A depressão é uma borboleta azul">
+                        </figure>
+                        <div class="livro-conteudo">
+                            <h4>A depressão é uma borboleta azul</h4>
+                            <p class="livro-detalhes">
+                                Brochura costurada, tipografia de leitura confortável, glossário de sentimentos e guia de acolhimento diário.
+                            </p>
+                            <p class="livro-preco">R$ 59,00</p>
+                            <label class="btn-carrinho">
+                                <input type="checkbox" class="check-item" aria-label="Adicionar A depressão é uma borboleta azul ao carrinho">
+                                <span>Adicionar ao carrinho</span>
+                            </label>
+                        </div>
+                    </article>
+
+                    <article class="livro-card">
+                        <figure class="livro-imagem">
+                            <img src="img/dependencia-do-amor.jpg" alt="Capa do livro Dependência do amor">
+                        </figure>
+                        <div class="livro-conteudo">
+                            <h4>Dependência do amor</h4>
+                            <p class="livro-detalhes">
+                                Edição revisada com notas de leitura, páginas pautadas para anotações pessoais e embalagem em papel pardo.
+                            </p>
+                            <p class="livro-preco">R$ 52,00</p>
+                            <label class="btn-carrinho">
+                                <input type="checkbox" class="check-item" aria-label="Adicionar Dependência do amor ao carrinho">
+                                <span>Adicionar ao carrinho</span>
+                            </label>
+                        </div>
+                    </article>
+
+                    <article class="livro-card">
+                        <figure class="livro-imagem">
+                            <img src="img/se-eu-fosse-capaz-de-amar.jpg" alt="Capa do livro Se eu fosse capaz de amar">
+                        </figure>
+                        <div class="livro-conteudo">
+                            <h4>Se eu fosse capaz de amar</h4>
+                            <p class="livro-detalhes">
+                                Impressão em tom marfim, orelhas ilustradas, perguntas para autoanálise e marcador temático incluso.
+                            </p>
+                            <p class="livro-preco">R$ 56,00</p>
+                            <label class="btn-carrinho">
+                                <input type="checkbox" class="check-item" aria-label="Adicionar Se eu fosse capaz de amar ao carrinho">
+                                <span>Adicionar ao carrinho</span>
+                            </label>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Categoria 2 -->
+                <h3 class="categoria-titulo">Limites e Força Interior</h3>
+                <div class="grade-livros">
+                    <article class="livro-card">
+                        <figure class="livro-imagem">
+                            <img src="img/onde-nao-existir-reciprocidade.jpg" alt="Capa do livro Onde não existir reciprocidade não se demore">
+                        </figure>
+                        <div class="livro-conteudo">
+                            <h4>Onde não existir reciprocidade não se demore</h4>
+                            <p class="livro-detalhes">
+                                Capa minimalista em tom terroso, miolo em papel pólen 80g, trechos destacados e cartão postal editorial.
+                            </p>
+                            <p class="livro-preco">R$ 55,00</p>
+                            <label class="btn-carrinho">
+                                <input type="checkbox" class="check-item" aria-label="Adicionar Onde não existir reciprocidade não se demore ao carrinho">
+                                <span>Adicionar ao carrinho</span>
+                            </label>
+                        </div>
+                    </article>
+
+                    <article class="livro-card">
+                        <figure class="livro-imagem">
+                            <img src="img/pessoas-intensas.jpg" alt="Capa do livro Para todas as pessoas intensas">
+                        </figure>
+                        <div class="livro-conteudo">
+                            <h4>Para todas as pessoas intensas</h4>
+                            <p class="livro-detalhes">
+                                Acabamento fosco aveludado, textos poéticos de respiro, espaço para notas e marcador ilustrado.
+                            </p>
+                            <p class="livro-preco">R$ 53,00</p>
+                            <label class="btn-carrinho">
+                                <input type="checkbox" class="check-item" aria-label="Adicionar Para todas as pessoas intensas ao carrinho">
+                                <span>Adicionar ao carrinho</span>
+                            </label>
+                        </div>
+                    </article>
+
+                    <article class="livro-card">
+                        <figure class="livro-imagem">
+                            <img src="img/pessoas-apaixonantes.jpg" alt="Capa do livro Para todas as pessoas apaixonantes">
+                        </figure>
+                        <div class="livro-conteudo">
+                            <h4>Para todas as pessoas apaixonantes</h4>
+                            <p class="livro-detalhes">
+                                Edição especial com margem ampliada, ensaios curtos sobre afeto e cuidado consigo, marcador incluso.
+                            </p>
+                            <p class="livro-preco">R$ 53,00</p>
+                            <label class="btn-carrinho">
+                                <input type="checkbox" class="check-item" aria-label="Adicionar Para todas as pessoas apaixonantes ao carrinho">
+                                <span>Adicionar ao carrinho</span>
+                            </label>
+                        </div>
+                    </article>
+
+                    <article class="livro-card">
+                        <figure class="livro-imagem">
+                            <img src="img/pessoas-resilientes.jpg" alt="Capa do livro Para todas as pessoas resilientes">
+                        </figure>
+                        <div class="livro-conteudo">
+                            <h4>Para todas as pessoas resilientes</h4>
+                            <p class="livro-detalhes">
+                                Papel pólen de alta gramatura, capítulos de recomeço, exercícios de pausa e embalagem afetiva.
+                            </p>
+                            <p class="livro-preco">R$ 57,00</p>
+                            <label class="btn-carrinho">
+                                <input type="checkbox" class="check-item" aria-label="Adicionar Para todas as pessoas resilientes ao carrinho">
+                                <span>Adicionar ao carrinho</span>
+                            </label>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Barra de Carrinho em CSS puro -->
+                <div class="barra-carrinho">
+                    <label for="detalhe-carrinho" class="btn-ver-carrinho">
+                        Ver carrinho (<span class="contador-livros"></span>)
+                    </label>
+                </div>
+
+                <input type="checkbox" id="detalhe-carrinho" class="toggle-carrinho">
+                <div class="painel-carrinho">
+                    <h4>Seleção marcada na página</h4>
+                    <p>
+                        Os livros marcados com <strong>Adicionado ao carrinho</strong> ficam destacados em tom terroso.
+                        Envie sua reserva pelo formulário abaixo ou retire na loja.
+                    </p>
+                    <a href="#contato" class="link-reservar">Ir para reserva e contato</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção de Contato / Formulário -->
+        <section id="contato" class="secao-contato">
+            <div class="contato-container">
+                <h3>Reserva e Atendimento</h3>
+                <p>Deixe seu nome, e-mail e os títulos escolhidos para separar na livraria ou combinar envio.</p>
+
+                <form class="formulario-livraria" action="#" method="post">
+                    <div class="campo-form">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+                    </div>
+
+                    <div class="campo-form">
+                        <label for="livros">Livros desejados ou mensagem</label>
+                        <textarea id="livros" name="livros" rows="3" placeholder="Ex.: Talvez sua jornada agora seja só sobre você e Para todas as pessoas resilientes" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-enviar-form">Confirmar interesse</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="rodape-container">
+            <p class="rodape-local">CLS 308, Bloco B, Loja 14 — Brasília, DF</p>
+            <p class="rodape-credito">
+                <span>&copy; 2026</span> <a href="#apresentacao">Entre Páginas</a> — Livraria &amp; Curadoria Literária
+            </p>
+            <p class="rodape-info">Atividade Avaliativa — 4ª Unidade</p>
+        </div>
+    </footer>
+</body>
+</html>
